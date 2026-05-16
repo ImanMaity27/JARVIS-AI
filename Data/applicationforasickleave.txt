@@ -1,0 +1,38 @@
+**Application for Sick Leave**
+
+[Your Name]  
+[Your Address]  
+[City, State, ZIP]  
+[Date]
+
+[Employer's Name]  
+[Employer's Title]  
+[Company Name]  
+[Company Address]  
+[City, State, ZIP]
+
+Dear [Employer's Name],
+
+I am writing to inform you that I will be taking a sick leave from [Date] to [Date] due to health reasons. I am currently under medical care and am not fit to come to work.
+
+The reason for my absence is [briefly mention the illness or injury, e.g., "I have a severe cold" or "I have injured my back"]. I am following the advice of my doctor and will return to work as soon as I am fully recovered.
+
+I apologize for any inconvenience this may cause and will ensure that all my tasks are completed as soon as possible upon my return. If there is anything specific that I need to do in the meantime, please let me know.
+
+Thank you for your understanding and support during this time.
+
+Sincerely,
+
+[Your Name]
+
+**Medical Certificate (to be attached)**
+
+[Medical Certificate with doctor's signature, stamp, and date]
+
+**Leave Details:**
+
+- Leave type: Sick Leave
+- Leave date: [Date] to [Date]
+- Number of days: [Number of days]
+
+Note: Customize the application as per your company's policies and your specific needs.
